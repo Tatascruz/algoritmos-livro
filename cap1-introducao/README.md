@@ -1,6 +1,6 @@
-# Entendendo Algorítmos - Capítulo 1
+# Entendendo Algoritmos - Capítulo 1
 
-Este projeto contém a implementação dos conceitos estudados no Capítulo 1 do livro *Entendendo Algorítmos*.
+Este projeto contém a implementação dos conceitos estudados no Capítulo 1 do livro *Entendendo Algoritmos*.
 
 ## Busca Linear
 
@@ -16,7 +16,7 @@ A busca binária funciona apenas em listas ordenadas.
 Ela reduz o problema pela metade a cada etapa.
 
 - Complexidade : **O(log n)**
-- Muio mais eficiente para grandes volumes de dados.
+- Muito mais eficiente para grandes volumes de dados.
 
 ## Comparação
 
@@ -38,7 +38,7 @@ Foram implementados :
 
 ## Notação Big O
 
-Big O é uma notação usada para descrever como o tempo de execução de um algorítmo 
+Big O é uma notação usada para descrever como o tempo de execução de um algoritmo 
 cresce conforme o tamanho da entrada aumenta.
 
 - Busca Linear -> O(n)
@@ -48,4 +48,4 @@ A busca binária é mais eficiente em grandes volumes de dados porque reduz pela
 
 ---
 
-Projeto criado para fortalecer raciocínio alagorítmo e fundamentos para backend.
+Projeto criado para fortalecer raciocínio alagoritmo e fundamentos para backend.
