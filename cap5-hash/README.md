@@ -11,14 +11,14 @@ Uma tabela hash guarda pares de **chave → valor** e permite achar um valor dir
 
 ## Agenda de telefones
 
-Uma agenda simples com `map[string]int`: o nome é a chave e o telefone é o valor. A consulta (`agenda["Anna"]`) vai direto ao valor.
+Uma agenda simples com `map[string]int`: o nome é a chave e o telefone é o valor. A consulta (`agenda["Flavia"]`) vai direto ao valor.
 
 ## Cadastro de usuários com JSON
 
 Um CRUD completo de usuários, usando um `map` como "banco de dados" em memória:
 
 - **Cadastrar**, **buscar**, **atualizar**, **remover** e **listar** usuários
-- A chave é o nome normalizado (minúsculas e sem espaços nas pontas), para não duplicar "Tata" e "tata "
+- A chave é o nome normalizado (minúsculas e sem espaços nas pontas), para não duplicar "Maria" e "maria "
 - Os dados são salvos em `usuarios.json` (pacote `encoding/json`) e carregados quando o programa inicia
 - Organizado com uma `struct` (`SistemaUsuarios`) e métodos
 
