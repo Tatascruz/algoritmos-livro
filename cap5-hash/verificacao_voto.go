@@ -14,9 +14,9 @@ func verificarEleitor(eleitor string, votaram map[string]bool) {
 func main() {
 	votaram := make(map[string]bool)
 
-	verificarEleitor("Tata", votaram)
-	verificarEleitor("Anna", votaram)
-	verificarEleitor("Tata", votaram)
-	verificarEleitor("Tete", votaram)
-	verificarEleitor("Anna", votaram)
+	verificarEleitor("Maria", votaram)
+	verificarEleitor("Flavia", votaram)
+	verificarEleitor("Maria", votaram)
+	verificarEleitor("Joana", votaram)
+	verificarEleitor("Flavia", votaram)
 }

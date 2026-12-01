@@ -5,10 +5,10 @@ import "fmt"
 func main() {
 
 	agenda := map[string]int{
-		"Tata": 9999,
-		"Anna": 8888,
-		"Tete": 7777,
+		"Maria":  9999,
+		"Flavia": 8888,
+		"Joana":  7777,
 	}
 
-	fmt.Println("Telefone da Anna:", agenda["Anna"])
+	fmt.Println("Telefone da Flavia:", agenda["Flavia"])
 }

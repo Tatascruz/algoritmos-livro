@@ -132,14 +132,14 @@ func main() {
 	sistema := NovoSistemaUsuarios("usuarios.json")
 
 	fmt.Println(sistema.Cadastrar(Usuario{
-		Nome:  "Tata",
-		Email: "tata@email.com",
+		Nome:  "Maria",
+		Email: "maria@email.com",
 		Idade: 40,
 	}))
 
 	fmt.Println(sistema.Cadastrar(Usuario{
-		Nome:  "Anna",
-		Email: "anna@email.com",
+		Nome:  "Flavia",
+		Email: "flavia@email.com",
 		Idade: 18,
 	}))
 
@@ -149,8 +149,8 @@ func main() {
 
 	fmt.Println()
 
-	fmt.Println(sistema.Atualizar("Tata", "novo_tata@gmail", 41))
-	fmt.Println(sistema.Remover("Anna"))
+	fmt.Println(sistema.Atualizar("Maria", "novo_maria@gmail.com", 41))
+	fmt.Println(sistema.Remover("Flavia"))
 
 	fmt.Println()
 
